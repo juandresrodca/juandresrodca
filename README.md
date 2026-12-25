@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1100&color=9FEF00&center=true&vCenter=true&width=780&lines=%3E+Juan+Andr%C3%A9s+Rodr%C3%ADguez;Microsoft+365+Administrator+L3+%C2%B7+Dublin;Intune+%C2%B7+Entra+ID+%C2%B7+Defender+XDR;PowerShell+%2B+Microsoft+Graph+automation;I+turn+Intune+tenants+into+queryable+graphs" alt="Juan Andrés Rodríguez, Microsoft 365 Administrator L3 in Dublin" />
 
-# Juan Andrés Rodríguez · Dublin, Ireland
+
 
 ## Microsoft 365 Administrator L3
 
