@@ -8,6 +8,16 @@
 
 [Online CV](https://juandresrodca.github.io/cv-juan/) · [LinkedIn](https://www.linkedin.com/in/juan-andres-rodriguez-itil) · [Técnicos UY](https://tecnicosuy.com.uy/) · [PowerShell Gallery](https://www.powershellgallery.com/packages/IntuneGraphKit)
 
+## By the numbers
+
+<div align="center">
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=juandresrodca&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0a0e16&title_color=9fef00&icon_color=9fef00&text_color=e6f7c9&ring_color=9fef00" alt="GitHub stats for juandresrodca" />
+
+<img width="99%" src="https://streak-stats.demolab.com?user=juandresrodca&hide_border=true&background=0a0e16&stroke=16351a&ring=9fef00&fire=9fef00&currStreakLabel=9fef00&sideLabels=e6f7c9&currStreakNum=e6f7c9&sideNums=e6f7c9&dates=6b7f4a" alt="Contribution streak" />
+
+</div>
+
 ## Featured work
 
 | Project | What it does |
